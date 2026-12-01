@@ -2,13 +2,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const RECIPE = `Laksa-Lite Coconut Lime
-1 pack chicken noodles 85 g, 1/2 sachet.
-Soup: 350 ml water, 100 ml coconut milk, 1 tsp curry paste (5 g), 1 tsp fish sauce, 1 tsp brown sugar, 10 ml lime juice.
-Add: 80 g frozen shrimp (thaw 5 min cold water), 60 g sliced mushrooms, 50 g pak choi, 40 g sprouts, 1 egg (55 g).
+1 pack chicken noodles 85 g, whole sachet.
+Soup: 350 ml water, 100 ml coconut milk, 1 tsp curry paste (5 g), 1/2 tsp fish sauce (2.5 ml), 1 tsp brown sugar, 10 ml lime juice.
+Add: 80 g frozen shrimp (thaw 5 min), 60 g sliced mushrooms, 50 g pak choi, 40 g sprouts, 1 egg (55 g).
 Top: 1 tbsp fried onions (5 g), 1 tbsp crushed peanuts (8 g), 1 tsp chilli crisp (5 g), 1 tbsp coriander, 1 lime wedge.
-Cook, 1 pan: 1) Boil egg high 6 min 30 s, cold-chill 1 min, peel, halve. 2) Mushrooms in 1 tsp oil medium-high 2 min golden, paste 30 s fragrant. 3) Soup + 1/2 sachet; simmer medium 2 min. 4) Noodles, stems 2 min; shrimp 90 s pink; leaves, sprouts 20 s. 5) Off heat: lime juice; bowl, egg + top.
-Variations: 1) 80 g firm tofu cubes sear 3 min for shrimp. 2) Dry: drain, toss 30 ml broth + top.
-Tips: 1) Pull noodles 30 s under pack time; carryover keeps bite, not soggy. 2) Warm bowl, exact soup: rich not thin. 3) Lime, chilli last; taste first; sachet only if dull.`;
+Cook, 1 pan: 1) Egg high 6 min 30 s, chill 1 min, peel, halve. 2) Mushrooms 1 tsp oil, medium-high 2 min; paste 30 s. 3) Soup + whole sachet, extras layered on pack flavour; simmer medium 2 min. 4) Noodles, stems 2 min; shrimp 90 s pink; leaves, sprouts 20 s. 5) Off heat, lime; bowl, egg, top.
+Variations: 1) 80 g firm tofu, sear 3 min, swap shrimp. 2) Dry: drain, toss 30 ml broth + top.
+Tips: 1) Pull noodles 30 s under pack time; carryover keeps bite, not soggy. 2) Warm bowl, exact soup: rich not thin. 3) Lime in, taste, then pinch salt only if still flat.`;
 
 const REQUIRED = [
   "85 g",
